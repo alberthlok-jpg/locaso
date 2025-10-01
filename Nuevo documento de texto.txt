@@ -1,0 +1,2114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>🌷​ Para mi machiin - Sorpresa Romántica Especial 💕</title>
+  <meta name="description" content="Una experiencia interactiva romántica especial para celebrar el 30 de septiembre. Descubre mensajes de amor únicos en un jardín virtual lleno de flores y sorpresas.">
+  <meta name="keywords" content="30 septiembre, sorpresa romántica, flores virtuales, mensajes de amor, experiencia interactiva, jardín virtual, celebración especial">
+  <meta name="author" content="Sorpresa Especial">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="🌷​ Para mi machiin - Sorpresa Romántica Especial 💕">
+  <meta property="og:description" content="Una experiencia interactiva romántica especial para celebrar el 30 de septiembre. Descubre mensajes de amor únicos en un jardín virtual.">
+  <meta property="og:image" content="https://i.pinimg.com/736x/48/73/32/4873329538169dc4a690e0325b1c87a0.jpg">
+  <meta property="og:url" content="">
+  <meta property="og:site_name" content="Sorpresa Romántica 30 Septiembre">
+  <meta property="og:locale" content="es_ES">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="💐 Feliz 30 de Septiembre - Sorpresa Romántica Especial 💕">
+  <meta name="twitter:description" content="Una experiencia interactiva romántica especial para celebrar el 30 de septiembre. Descubre mensajes de amor únicos.">
+  <meta name="twitter:image" content="https://i.pinimg.com/736x/48/73/32/4873329538169dc4a690e0325b1c87a0.jpg">
+  
+  <!-- Mobile Optimization -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sorpresa 30 Sept">
+  
+  <!-- Theme Color -->
+  <meta name="theme-color" content="#211E1E">
+  <meta name="msapplication-navbutton-color" content="#211E1E">
+  <meta name="apple-mobile-web-app-status-bar-style" content="#211E1E">
+  
+  <!-- Performance & Security -->
+  <meta name="referrer" content="no-referrer-when-downgrade">
+  <link rel="preconnect" href="https://i.pinimg.com">
+  <link rel="preconnect" href="https://i.postimg.cc">
+  <link rel="dns-prefetch" href="//github.com">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💐</text></svg>">
+  
+  <!-- Schema.org structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Sorpresa Romántica 30 Septiembre",
+    "description": "Experiencia interactiva romántica para celebrar el 30 de septiembre con flores virtuales y mensajes de amor",
+    "applicationCategory": "Entertainment",
+    "operatingSystem": "Any",
+    "url": "",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Sorpresa Especial"
+    }
+  }
+  </script>
+  <style>
+    *,
+    *::after,
+    *::before {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      overflow: hidden;
+    }
+
+    :root {
+      --dark-color: #0a2a5a;
+      --fl-speed: 0.8s;
+      --speed-leaf: 2s;
+    }
+
+    body {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      background: linear-gradient(135deg, #0a2a5a 0%, #1e3c72 50%, #2a5298 100%);
+      /* perspective: 1000px; */
+      position: relative;
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image:
+        radial-gradient(2px 2px at 20px 30px, #fff, transparent),
+        radial-gradient(2px 2px at 40px 70px, #ff69b4, transparent),
+        radial-gradient(1px 1px at 90px 40px, #ffd700, transparent),
+        radial-gradient(1px 1px at 130px 80px, #00bfff, transparent);
+      background-repeat: repeat;
+      background-size: 200px 150px;
+      animation: magicalStars 8s linear infinite;
+      opacity: 0.6;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .night {
+      position: fixed;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      width: 100%;
+      height: 100%;
+      filter: blur(0.1vmin) brightness(1.2) contrast(1.1);
+      background: #010113;
+      animation: nightSky 8s ease-in-out infinite;
+    }
+
+    .night::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background:
+        radial-gradient(circle at 20% 30%, rgba(255, 215, 0, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 80% 20%, rgba(138, 43, 226, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 80%, rgba(0, 191, 255, 0.1) 0%, transparent 60%);
+      animation: magicalOverlay 6s ease-in-out infinite;
+    }
+
+    .flowers {
+      position: relative;
+      transform: scale(1);
+      z-index: 2;
+      filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.3));
+    }
+
+    .flowers::before {
+      content: '';
+      position: absolute;
+      top: -20%;
+      left: -10%;
+      right: -10%;
+      bottom: -20%;
+      background:
+        radial-gradient(circle at 30% 70%, rgba(255, 182, 193, 0.2) 0%, transparent 50%),
+        radial-gradient(circle at 70% 30%, rgba(173, 216, 230, 0.15) 0%, transparent 50%);
+      z-index: -1;
+      animation: gardenGlow 5s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .flower {
+      position: absolute;
+      bottom: 18vmin;
+      transform-origin: bottom center;
+      z-index: 50;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      filter: drop-shadow(0 5px 15px rgba(255, 105, 180, 0.3));
+    }
+
+    .flower:hover {
+      transform: scale(1.1);
+      filter:
+        drop-shadow(0 8px 25px rgba(255, 105, 180, 0.6)) brightness(1.2) saturate(1.3);
+      z-index: 100;
+    }
+
+    .flower:hover>img:not(.flower__img--bg) {
+      animation-play-state: paused;
+      transform: translateX(-50%) scale(1.1);
+      box-shadow:
+        0 0 30px rgba(255, 105, 180, 0.8),
+        0 5px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .flower__line {
+      height: 75vmin;
+      width: 2.5vmin;
+      background-image: linear-gradient(to left,
+          rgb(0, 0, 0, 0.3),
+          transparent,
+          rgba(255, 255, 255, 0.2)),
+        linear-gradient(to top, transparent 10%, #2d5016, #4a7c23, #6b8e23);
+      box-shadow: inset 0 0 2px rgba(0, 0, 0, 0.7);
+      animation: grow-flower-tree 4s backwards;
+    }
+
+    /* Alturas específicas de los tallos */
+    .flower--1 .flower__line,
+    .flower--6 .flower__line {
+      height: 90vmin;
+    }
+
+    .flower--2 .flower__line,
+    .flower--3 .flower__line,
+    .flower--9 .flower__line {
+      height: 80vmin;
+    }
+
+    .flower--4 .flower__line {
+      height: 110vmin;
+    }
+
+    .flower--5 .flower__line {
+      height: 105vmin;
+    }
+
+    .flower--7 .flower__line {
+      height: 85vmin;
+    }
+
+    .flower--8 .flower__line {
+      height: 95vmin;
+    }
+
+    .flower--10 .flower__line {
+      height: 100vmin;
+    }
+
+    .flower__line__leaf {
+      --w: 10vmin;
+      --h: 16vmin;
+      position: absolute;
+      top: 18%;
+      left: 90%;
+      width: var(--w);
+      height: var(--h);
+      border-top-right-radius: var(--h);
+      border-bottom-left-radius: var(--h);
+      background-image: url('https://i.pinimg.com/1200x/a2/0f/a7/a20fa7fa0c256ea866ceffbc27989923.jpg');
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      border: 2px solid #7fd0ff;
+      box-shadow: 0 2px 12px #7fd0ff, 0 2px 8px #0a2a5a88;
+      background-color: transparent;
+      z-index: 20;
+    }
+
+    .flower__line__leaf--1 {
+      transform: rotate(70deg) rotateY(30deg);
+    }
+
+    .flower__line__leaf--2 {
+      top: 45%;
+      transform: rotate(70deg) rotateY(30deg);
+    }
+
+    .flower__line__leaf--3,
+    .flower__line__leaf--4 {
+      border-top-right-radius: 0;
+      border-bottom-left-radius: 0;
+      border-top-left-radius: var(--h);
+      border-bottom-right-radius: var(--h);
+      left: -460%;
+      top: 12%;
+      transform: rotate(-70deg) rotateY(30deg);
+    }
+
+    .flower__line__leaf--4 {
+      top: 40%;
+    }
+
+    .flower__light {
+      position: absolute;
+      bottom: 0vmin;
+      width: 0.8vmin;
+      height: 0.8vmin;
+      background-color: #8b4513;
+      border-radius: 50%;
+      filter: blur(0.1vmin);
+      animation: sunflower-seeds 6s linear infinite backwards;
+      box-shadow: 0 0 1vmin rgba(139, 69, 19, 0.8);
+    }
+
+    .flower__light:nth-child(odd) {
+      background-color: #654321;
+    }
+
+    .flower__light--1 {
+      left: -2vmin;
+      animation-delay: 1s;
+    }
+
+    .flower__light--2 {
+      left: 3vmin;
+      animation-delay: 0.5s;
+    }
+
+    .flower__light--3 {
+      left: -6vmin;
+      animation-delay: 0.3s;
+    }
+
+    .flower__light--4 {
+      left: 6vmin;
+      animation-delay: 0.9s;
+    }
+
+    .flower__light--5 {
+      left: -1vmin;
+      animation-delay: 1.5s;
+    }
+
+    .flower__light--6 {
+      left: -4vmin;
+      animation-delay: 3s;
+    }
+
+    .flower__light--7 {
+      left: 3vmin;
+      animation-delay: 2s;
+    }
+
+    .flower__light--8 {
+      left: -6vmin;
+      animation-delay: 3.5s;
+    }
+
+    .flower__grass {
+      --c: #4a7c23;
+      --line-w: 2vmin;
+      position: absolute;
+      bottom: 12vmin;
+      left: -7vmin;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      z-index: 20;
+      transform-origin: bottom center;
+      transform: rotate(-48deg) rotateY(40deg);
+    }
+
+    .flower__grass--1 {
+      animation: moving-grass 2s linear infinite;
+    }
+
+    .flower__grass--2 {
+      left: 2vmin;
+      bottom: 10vmin;
+      transform: scale(0.5) rotate(75deg) rotateX(10deg) rotateY(-200deg);
+      opacity: 0.8;
+      z-index: 0;
+      animation: moving-grass--2 1.5s linear infinite;
+    }
+
+    .flower__grass--3 {
+      left: -25vmin;
+      bottom: 8vmin;
+      transform: scale(0.7) rotate(-30deg) rotateY(45deg);
+      opacity: 0.9;
+      z-index: 15;
+      animation: moving-grass--3 2.2s linear infinite;
+    }
+
+    .flower__grass--4 {
+      left: -35vmin;
+      bottom: 15vmin;
+      transform: scale(0.4) rotate(60deg) rotateX(15deg) rotateY(-180deg);
+      opacity: 0.7;
+      z-index: 5;
+      animation: moving-grass--4 1.8s linear infinite;
+    }
+
+    .flower__grass--5 {
+      left: -18vmin;
+      bottom: 6vmin;
+      transform: scale(0.6) rotate(-60deg) rotateY(60deg);
+      opacity: 0.85;
+      z-index: 12;
+      animation: moving-grass--5 2.5s linear infinite;
+    }
+
+    .flower__grass--6 {
+      left: 25vmin;
+      bottom: 9vmin;
+      transform: scale(0.65) rotate(35deg) rotateY(-45deg);
+      opacity: 0.9;
+      z-index: 15;
+      animation: moving-grass--6 2.3s linear infinite;
+    }
+
+    .flower__grass--7 {
+      left: 35vmin;
+      bottom: 14vmin;
+      transform: scale(0.45) rotate(-70deg) rotateX(20deg) rotateY(170deg);
+      opacity: 0.75;
+      z-index: 8;
+      animation: moving-grass--7 1.9s linear infinite;
+    }
+
+    .flower__grass--8 {
+      left: 18vmin;
+      bottom: 5vmin;
+      transform: scale(0.55) rotate(50deg) rotateY(-70deg);
+      opacity: 0.8;
+      z-index: 10;
+      animation: moving-grass--8 2.1s linear infinite;
+    }
+
+    .flower__grass--9 {
+      left: -45vmin;
+      bottom: 20vmin;
+      transform: scale(0.3) rotate(20deg) rotateY(90deg);
+      opacity: 0.6;
+      z-index: 2;
+      animation: moving-grass--9 1.6s linear infinite;
+    }
+
+    .flower__grass--10 {
+      left: 42vmin;
+      bottom: 18vmin;
+      transform: scale(0.35) rotate(-45deg) rotateY(-120deg);
+      opacity: 0.65;
+      z-index: 3;
+      animation: moving-grass--10 2.0s linear infinite;
+    }
+
+    .flower__grass--top {
+      width: 7vmin;
+      height: 10vmin;
+      border-top-right-radius: 100%;
+      border-right: var(--line-w) solid var(--c);
+      transform-origin: bottom center;
+      transform: rotate(-2deg);
+    }
+
+    .flower__grass--bottom {
+      margin-top: -2px;
+      width: var(--line-w);
+      height: 25vmin;
+      background-image: linear-gradient(to top, transparent, var(--c));
+    }
+
+    .flower__grass__leaf {
+      --size: 10vmin;
+      position: absolute;
+      width: calc(var(--size) * 2.1);
+      height: var(--size);
+      border-top-left-radius: var(--size);
+      border-top-right-radius: var(--size);
+      background-image: linear-gradient(to top,
+          transparent,
+          transparent 30%,
+          var(--c));
+      z-index: 100;
+    }
+
+    .flower__grass__leaf--1 {
+      top: -6%;
+      left: 30%;
+      --size: 6vmin;
+      transform: rotate(-20deg);
+      animation: growing-grass-ans--1 var(--speed-leaf) 2.6s backwards;
+    }
+
+    .flower__grass__leaf--2 {
+      top: -5%;
+      left: -110%;
+      --size: 6vmin;
+      transform: rotate(10deg);
+      animation: growing-grass-ans--2 var(--speed-leaf) 2.4s linear backwards;
+    }
+
+    .flower__grass__leaf--3 {
+      top: 5%;
+      left: 60%;
+      --size: 8vmin;
+      transform: rotate(-18deg) rotateX(-20deg);
+      animation: growing-grass-ans--3 var(--speed-leaf) 2.2s linear backwards;
+    }
+
+    .flower__grass__leaf--4 {
+      top: 6%;
+      left: -135%;
+      --size: 8vmin;
+      transform: rotate(2deg);
+      animation: growing-grass-ans--4 var(--speed-leaf) 2s linear backwards;
+    }
+
+    .flower__grass__leaf--5 {
+      top: 20%;
+      left: 60%;
+      --size: 10vmin;
+      transform: rotate(-24deg) rotateX(-20deg);
+      animation: growing-grass-ans--5 var(--speed-leaf) 1.8s linear backwards;
+    }
+
+    .flower__grass__leaf--6 {
+      top: 22%;
+      left: -180%;
+      --size: 10vmin;
+      transform: rotate(10deg);
+      animation: growing-grass-ans--6 var(--speed-leaf) 1.6s linear backwards;
+    }
+
+    .flower__grass__leaf--7 {
+      top: 39%;
+      left: 70%;
+      --size: 10vmin;
+      transform: rotate(-10deg);
+      animation: growing-grass-ans--7 var(--speed-leaf) 1.4s linear backwards;
+    }
+
+    .flower__grass__leaf--8 {
+      top: 40%;
+      left: -215%;
+      --size: 11vmin;
+      transform: rotate(10deg);
+      animation: growing-grass-ans--8 var(--speed-leaf) 1.2s linear backwards;
+    }
+
+    .flower__grass__overlay {
+      position: absolute;
+      top: -10%;
+      right: 0%;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+      filter: blur(1.5vmin);
+      z-index: 100;
+    }
+
+    /* Estilos para el modal */
+    #modal-flor {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100vw;
+      height: 100vh;
+      background:
+        radial-gradient(circle at center, rgba(138, 43, 226, 0.2), transparent 70%),
+        linear-gradient(135deg, rgba(0, 0, 0, 0.9), rgba(25, 25, 112, 0.8));
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      backdrop-filter: blur(15px);
+      animation: modalFadeIn 0.5s ease-out;
+    }
+
+    #cerrar-modal {
+      position: absolute;
+      top: 3vmin;
+      right: 5vmin;
+      font-size: 6vmin;
+      color: #fff;
+      cursor: pointer;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      z-index: 1001;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+    }
+
+    #cerrar-modal:hover {
+      color: #ff69b4;
+      transform: scale(1.2) rotate(90deg);
+      text-shadow: 0 0 20px #ff69b4;
+    }
+
+    #modal-img {
+      max-width: 85vw;
+      max-height: 65vh;
+      border-radius: 20px;
+      box-shadow:
+        0 20px 60px rgba(255, 105, 180, 0.4),
+        0 0 40px rgba(255, 255, 255, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      margin-bottom: 3vmin;
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      transition: transform 0.3s ease;
+      animation: imageZoom 0.6s ease-out 0.2s both;
+    }
+
+    #modal-img:hover {
+      transform: scale(1.02);
+    }
+
+    #modal-msg {
+      color: #ffffff;
+      font-size: clamp(3vmin, 4.5vmin, 6vmin);
+      text-align: center;
+      max-width: 90vw;
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', 'Helvetica Neue', sans-serif;
+      font-weight: 400;
+      line-height: 1.6;
+      letter-spacing: 0.5px;
+      animation: messageSlide 0.8s ease-out 0.4s both;
+      padding: clamp(2rem, 4vmin, 3rem);
+      border-radius: 20px;
+      backdrop-filter: blur(20px);
+      background: 
+        linear-gradient(135deg, 
+          rgba(255, 255, 255, 0.25) 0%,
+          rgba(255, 255, 255, 0.1) 50%,
+          rgba(255, 255, 255, 0.05) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.3),
+        0 2px 8px rgba(255, 105, 180, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.4),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.1);
+      text-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.5),
+        0 0 20px rgba(255, 255, 255, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #modal-msg::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, 
+        transparent, 
+        rgba(255, 255, 255, 0.2), 
+        transparent);
+      animation: shimmer 3s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    #modal-msg::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        radial-gradient(circle at 30% 20%, rgba(255, 182, 193, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 70% 80%, rgba(173, 216, 230, 0.1) 0%, transparent 50%);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    /* Estilos para imágenes de flores */
+    .flower__img--bg {
+      position: absolute;
+      left: 50%;
+      top: -3vmin;
+      transform: translateX(-50%);
+      width: 32vmin;
+      height: 32vmin;
+      z-index: 1;
+      opacity: 0.95;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .flower>img:not(.flower__img--bg) {
+      width: 24vmin;
+      height: 24vmin;
+      border-radius: 50%;
+      object-fit: cover;
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      box-shadow: 0 2px 18px #0005;
+      z-index: 10;
+      animation: blooming-flower 2s backwards;
+    }
+
+    /* Posiciones específicas de cada flor */
+    .flower--1 {
+      left: 0%;
+      bottom: 18vmin;
+      transform: rotate(-40deg);
+      animation: moving-flower-1 4s linear infinite;
+    }
+
+    .flower--2 {
+      left: 10%;
+      bottom: 20vmin;
+      transform: rotate(-30deg);
+      animation: moving-flower-2 4s linear infinite;
+    }
+
+    .flower--3 {
+      left: 20%;
+      bottom: 16vmin;
+      transform: rotate(-20deg);
+      animation: moving-flower-3 4s linear infinite;
+    }
+
+    .flower--4 {
+      left: 30%;
+      bottom: 22vmin;
+      transform: rotate(-10deg);
+      animation: moving-flower-4 3.5s linear infinite;
+    }
+
+    .flower--5 {
+      left: 40%;
+      bottom: 15vmin;
+      transform: rotate(-5deg);
+      animation: moving-flower-5 4.5s linear infinite;
+    }
+
+    .flower--6 {
+      left: 60%;
+      bottom: 19vmin;
+      transform: rotate(5deg);
+      animation: moving-flower-1 4s linear infinite;
+    }
+
+    .flower--7 {
+      left: 70%;
+      bottom: 17vmin;
+      transform: rotate(10deg);
+      animation: moving-flower-2 4s linear infinite;
+    }
+
+    .flower--8 {
+      left: 80%;
+      bottom: 21vmin;
+      transform: rotate(20deg);
+      animation: moving-flower-3 4s linear infinite;
+    }
+
+    .flower--9 {
+      left: 90%;
+      bottom: 14vmin;
+      transform: rotate(30deg);
+      animation: moving-flower-4 3.5s linear infinite;
+    }
+
+    .flower--10 {
+      left: 100%;
+      bottom: 23vmin;
+      transform: rotate(40deg);
+      animation: moving-flower-5 4.5s linear infinite;
+    }
+
+    /* Retrasos específicos para las animaciones de floración */
+    .flower--1>img:not(.flower__img--bg) {
+      animation-delay: 0s;
+    }
+
+    .flower--2>img:not(.flower__img--bg) {
+      animation-delay: 0.2s;
+    }
+
+    .flower--3>img:not(.flower__img--bg) {
+      animation-delay: 0.4s;
+    }
+
+    .flower--4>img:not(.flower__img--bg) {
+      animation-delay: 0.6s;
+    }
+
+    .flower--5>img:not(.flower__img--bg) {
+      animation-delay: 0.8s;
+    }
+
+    .flower--6>img:not(.flower__img--bg) {
+      animation-delay: 1s;
+    }
+
+    .flower--7>img:not(.flower__img--bg) {
+      animation-delay: 1.2s;
+    }
+
+    .flower--8>img:not(.flower__img--bg) {
+      animation-delay: 1.4s;
+    }
+
+    .flower--9>img:not(.flower__img--bg) {
+      animation-delay: 1.6s;
+    }
+
+    .flower--10>img:not(.flower__img--bg) {
+      animation-delay: 1.8s;
+    }
+
+    /* Retrasos para los tallos */
+    .flower--1 .flower__line {
+      animation: grow-flower-tree 4s backwards;
+    }
+
+    .flower--2 .flower__line {
+      animation: grow-flower-tree 4s 0.2s backwards;
+    }
+
+    .flower--3 .flower__line {
+      animation: grow-flower-tree 4s 0.4s backwards;
+    }
+
+    .flower--4 .flower__line {
+      animation: grow-flower-tree 4s 0.6s backwards;
+    }
+
+    .flower--5 .flower__line {
+      animation: grow-flower-tree 4s 0.8s backwards;
+    }
+
+    .flower--6 .flower__line {
+      animation: grow-flower-tree 4s 1s backwards;
+    }
+
+    .flower--7 .flower__line {
+      animation: grow-flower-tree 4s 1.2s backwards;
+    }
+
+    .flower--8 .flower__line {
+      animation: grow-flower-tree 4s 1.4s backwards;
+    }
+
+    .flower--9 .flower__line {
+      animation: grow-flower-tree 4s 1.6s backwards;
+    }
+
+    .flower--10 .flower__line {
+      animation: grow-flower-tree 4s 1.8s backwards;
+    }
+
+    /* Texto principal moderno */
+    .special-text {
+      position: fixed;
+      top: 8%;
+      left: 50%;
+      transform: translateX(-50%);
+      color: #ffffff;
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+      font-weight: 300;
+      font-size: clamp(10vmin, 7vmin, 8vmin);
+      text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+      z-index: 2001;
+      opacity: 0;
+      animation: modernFadeIn 2.5s 0.8s ease-out forwards;
+      text-align: center;
+      pointer-events: none;
+      letter-spacing: 1px;
+      line-height: 1.2;
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.08);
+      padding: 1.5rem 4rem;
+      border-radius: 25px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    /* ===== MENSAJE PARA ESCRITORIO ===== */
+    #mensaje-escritorio {
+      display: none;
+      position: fixed;
+      z-index: 999999;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: linear-gradient(135deg, #0a2a5a 0%, #1e3c72 50%, #2a5298 100%);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .mensaje-desktop-contenido {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(15px);
+      border-radius: 20px;
+      padding: 3rem;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+      max-width: 500px;
+    }
+
+    .mensaje-desktop-titulo {
+      font-family: 'Arial Black', Arial, sans-serif;
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+      color: #ffd700;
+      text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+    }
+
+    .mensaje-desktop-texto {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    .mensaje-desktop-icono {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+      animation: phoneFloat 2s ease-in-out infinite;
+    }
+
+    @keyframes phoneFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    /* ===== ESTILOS RESPONSIVOS ===== */
+    @media (min-width: 769px) {
+      #mensaje-escritorio {
+        display: flex !important;
+      }
+      
+      #pantalla-inicio,
+      #contenido-web {
+        display: none !important;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .special-text {
+        font-size: 6vw;
+        padding: 1rem 4rem;
+        border-radius: 20px;
+        top: 6%;
+      }
+
+      .inicio-titulo {
+        font-size: 10vw;
+        margin-bottom: 1rem;
+      }
+
+      .cars-container {
+        height: 120px;
+        margin: 1rem 0;
+      }
+
+      .car {
+        font-size: 2rem;
+      }
+
+      #btn-iniciar {
+        font-size: 4vw;
+        padding: 1em 2em;
+      }
+    }
+
+    /* ===== ANIMACIONES Y KEYFRAMES ===== */
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes nightSky {
+
+      0%,
+      100% {
+        filter: blur(0.1vmin) brightness(1.2) contrast(1.1);
+      }
+
+      50% {
+        filter: blur(0.15vmin) brightness(1.4) contrast(1.2);
+      }
+    }
+
+    @keyframes magicalOverlay {
+
+      0%,
+      100% {
+        opacity: 0.8;
+      }
+
+      50% {
+        opacity: 1;
+      }
+    }
+
+    @keyframes modernFadeIn {
+      0% {
+        opacity: 0;
+        transform: translateX(-50%) translateY(20px);
+        backdrop-filter: blur(0px);
+        background: rgba(255, 255, 255, 0);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0px);
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.08);
+      }
+    }
+
+    @keyframes gardenGlow {
+
+      0%,
+      100% {
+        opacity: 0.6;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.9;
+        transform: scale(1.05);
+      }
+    }
+
+    @keyframes magicalStars {
+      0% {
+        transform: translateY(0px);
+      }
+
+      100% {
+        transform: translateY(-150px);
+      }
+    }
+
+    @keyframes modalFadeIn {
+      0% {
+        opacity: 0;
+        backdrop-filter: blur(0px);
+      }
+
+      100% {
+        opacity: 1;
+        backdrop-filter: blur(15px);
+      }
+    }
+
+    @keyframes imageZoom {
+      0% {
+        opacity: 0;
+        transform: scale(0.8) rotateY(20deg);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1) rotateY(0deg);
+      }
+    }
+
+    @keyframes messageSlide {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0px);
+      }
+    }
+
+    .grow-ans {
+      animation: grow-ans 2s var(--d) backwards;
+    }
+
+    .growing-grass {
+      animation: growing-grass-ans 1s 2s backwards;
+    }
+
+    .not-loaded * {
+      animation-play-state: paused !important;
+    }
+
+    @keyframes grow-ans {
+      0% {
+        transform: scale(0);
+        opacity: 0;
+      }
+    }
+
+    @keyframes growing-grass-ans {
+      0% {
+        transform: scale(0);
+      }
+    }
+
+    @keyframes growing-grass-ans--1 {
+      0% {
+        transform-origin: bottom left;
+        transform: rotate(-20deg) scale(0);
+      }
+    }
+
+    @keyframes growing-grass-ans--2 {
+      0% {
+        transform-origin: bottom right;
+        transform: rotate(10deg) scale(0);
+      }
+    }
+
+    @keyframes growing-grass-ans--3 {
+      0% {
+        transform-origin: bottom left;
+        transform: rotate(-18deg) rotateX(-20deg) scale(0);
+      }
+    }
+
+    @keyframes growing-grass-ans--4 {
+      0% {
+        transform-origin: bottom right;
+        transform: rotate(2deg) scale(0);
+      }
+    }
+
+    @keyframes growing-grass-ans--5 {
+      0% {
+        transform-origin: bottom left;
+        transform: rotate(-24deg) rotateX(-20deg) scale(0);
+      }
+    }
+
+    @keyframes growing-grass-ans--6 {
+      0% {
+        transform-origin: bottom right;
+        transform: rotate(10deg) scale(0);
+      }
+    }
+
+    @keyframes growing-grass-ans--7 {
+      0% {
+        transform-origin: bottom left;
+        transform: rotate(-10deg) scale(0);
+      }
+    }
+
+    @keyframes growing-grass-ans--8 {
+      0% {
+        transform-origin: bottom right;
+        transform: rotate(10deg) scale(0);
+      }
+    }
+
+    @keyframes sunflower-seeds {
+      0% {
+        opacity: 0;
+        transform: translateY(0vmin) rotate(0deg);
+      }
+
+      20% {
+        opacity: 1;
+        transform: translateY(-3vmin) translateX(-1vmin) rotate(45deg);
+      }
+
+      40% {
+        opacity: 1;
+        transform: translateY(-8vmin) translateX(1vmin) rotate(90deg);
+      }
+
+      60% {
+        transform: translateY(-12vmin) translateX(-1vmin) rotate(135deg);
+      }
+
+      80% {
+        transform: translateY(-16vmin) translateX(2vmin) rotate(180deg);
+        opacity: 0.5;
+      }
+
+      100% {
+        transform: translateY(-25vmin) rotate(225deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes moving-flower-1 {
+
+      0%,
+      100% {
+        transform: rotate(2deg);
+      }
+
+      50% {
+        transform: rotate(-2deg);
+      }
+    }
+
+    @keyframes moving-flower-2 {
+
+      0%,
+      100% {
+        transform: rotate(18deg);
+      }
+
+      50% {
+        transform: rotate(14deg);
+      }
+    }
+
+    @keyframes moving-flower-3 {
+
+      0%,
+      100% {
+        transform: rotate(-18deg);
+      }
+
+      50% {
+        transform: rotate(-20deg) rotateY(-10deg);
+      }
+    }
+
+    @keyframes moving-flower-4 {
+
+      0%,
+      100% {
+        transform: rotate(9deg);
+      }
+
+      50% {
+        transform: rotate(12deg) rotateY(9deg);
+      }
+    }
+
+    @keyframes moving-flower-5 {
+
+      0%,
+      100% {
+        transform: rotate(-5deg);
+      }
+
+      50% {
+        transform: rotate(-11deg) rotateY(5deg);
+      }
+    }
+
+    @keyframes blooming-leaf-right {
+      0% {
+        transform-origin: left;
+        transform: rotate(70deg) rotateY(30deg) scale(0);
+      }
+    }
+
+    @keyframes blooming-leaf-left {
+      0% {
+        transform-origin: right;
+        transform: rotate(-70deg) rotateY(30deg) scale(0);
+      }
+    }
+
+    @keyframes grow-flower-tree {
+      0% {
+        height: 0;
+        border-radius: 1vmin;
+      }
+    }
+
+    @keyframes blooming-flower {
+      0% {
+        transform: scale(0);
+      }
+    }
+
+    @keyframes moving-grass {
+
+      0%,
+      100% {
+        transform: rotate(-48deg) rotateY(40deg);
+      }
+
+      50% {
+        transform: rotate(-50deg) rotateY(40deg);
+      }
+    }
+
+    @keyframes moving-grass--2 {
+
+      0%,
+      100% {
+        transform: scale(0.5) rotate(75deg) rotateX(10deg) rotateY(-200deg);
+      }
+
+      50% {
+        transform: scale(0.5) rotate(79deg) rotateX(10deg) rotateY(-200deg);
+      }
+    }
+
+    /* Animaciones de hierba adicionales */
+    @keyframes moving-grass--3 {
+
+      0%,
+      100% {
+        transform: scale(0.7) rotate(-30deg) rotateY(45deg);
+      }
+
+      50% {
+        transform: scale(0.7) rotate(-33deg) rotateY(50deg);
+      }
+    }
+
+    @keyframes moving-grass--4 {
+
+      0%,
+      100% {
+        transform: scale(0.4) rotate(60deg) rotateX(15deg) rotateY(-180deg);
+      }
+
+      50% {
+        transform: scale(0.4) rotate(63deg) rotateX(18deg) rotateY(-175deg);
+      }
+    }
+
+    @keyframes moving-grass--5 {
+
+      0%,
+      100% {
+        transform: scale(0.6) rotate(-60deg) rotateY(60deg);
+      }
+
+      50% {
+        transform: scale(0.6) rotate(-57deg) rotateY(65deg);
+      }
+    }
+
+    @keyframes moving-grass--6 {
+
+      0%,
+      100% {
+        transform: scale(0.65) rotate(35deg) rotateY(-45deg);
+      }
+
+      50% {
+        transform: scale(0.65) rotate(38deg) rotateY(-40deg);
+      }
+    }
+
+    @keyframes moving-grass--7 {
+
+      0%,
+      100% {
+        transform: scale(0.45) rotate(-70deg) rotateX(20deg) rotateY(170deg);
+      }
+
+      50% {
+        transform: scale(0.45) rotate(-67deg) rotateX(23deg) rotateY(175deg);
+      }
+    }
+
+    @keyframes moving-grass--8 {
+
+      0%,
+      100% {
+        transform: scale(0.55) rotate(50deg) rotateY(-70deg);
+      }
+
+      50% {
+        transform: scale(0.55) rotate(53deg) rotateY(-65deg);
+      }
+    }
+
+    @keyframes moving-grass--9 {
+
+      0%,
+      100% {
+        transform: scale(0.3) rotate(20deg) rotateY(90deg);
+      }
+
+      50% {
+        transform: scale(0.3) rotate(23deg) rotateY(95deg);
+      }
+    }
+
+    @keyframes moving-grass--10 {
+
+      0%,
+      100% {
+        transform: scale(0.35) rotate(-45deg) rotateY(-120deg);
+      }
+
+      50% {
+        transform: scale(0.35) rotate(-42deg) rotateY(-115deg);
+      }
+    }
+
+    /* ===== PANTALLA DE INICIO (HOT WHEELS THEME) ===== */
+    #pantalla-inicio {
+      position: fixed;
+      z-index: 99999;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: linear-gradient(135deg, #0a2a5a 0%, #1e3c72 50%, #2a5298 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    #pantalla-inicio::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(255, 69, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 60%, rgba(0, 191, 255, 0.1) 0%, transparent 50%);
+      animation: backgroundShimmer 4s ease-in-out infinite;
+    }
+
+    .inicio-titulo {
+      font-family: 'Arial Black', Arial, sans-serif;
+      font-size: clamp(2rem, 8vw, 6rem);
+      font-weight: 800;
+      color: #fff;
+      text-shadow:
+        0 0 10px #ff4500,
+        0 0 20px #ff4500,
+        0 0 30px #ff4500,
+        2px 2px 0px #000,
+        4px 4px 0px #333;
+      margin-bottom: 2rem;
+      text-align: center;
+      animation: titleGlow 2s ease-in-out infinite alternate;
+      letter-spacing: 3px;
+      transform: perspective(500px) rotateX(15deg);
+    }
+
+    .cars-container {
+      position: relative;
+      width: 100%;
+      height: 300px;
+      margin: 2rem 0;
+      overflow: hidden;
+    }
+
+    .car {
+      position: absolute;
+      font-size: 3rem;
+      animation: raceCars 3s linear infinite;
+    }
+
+    .car--1 {
+      top: 20%;
+      animation-delay: 0s;
+      color: #ff4500;
+      filter: drop-shadow(0 0 8px #ff4500);
+    }
+
+    .car--2 {
+      top: 50%;
+      animation-delay: -1s;
+      color: #00bfff;
+      filter: drop-shadow(0 0 8px #00bfff);
+    }
+
+    .car--3 {
+      top: 80%;
+      animation-delay: -2s;
+      color: #ffd700;
+      filter: drop-shadow(0 0 8px #ffd700);
+    }
+
+    #btn-iniciar {
+      position: relative;
+      font-family: 'Arial Black', Arial, sans-serif;
+      font-size: clamp(1.2rem, 4vw, 2rem);
+      font-weight: 900;
+      padding: 1.2em 2.5em;
+      border-radius: 50px;
+      border: 3px solid #ffd700;
+      background: linear-gradient(145deg, #ff4500, #ff6500, #ff4500);
+      color: #fff;
+      text-shadow: 2px 2px 0px #000;
+      cursor: pointer;
+      transform: translateY(0);
+      transition: all 0.3s ease;
+      box-shadow:
+        0 8px 25px rgba(255, 69, 0, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+        inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+      animation: buttonPulse 2s ease-in-out infinite, buttonFloat 3s ease-in-out infinite;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    #btn-iniciar:hover {
+      transform: translateY(-5px) scale(1.05);
+      box-shadow:
+        0 15px 35px rgba(255, 69, 0, 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        inset 0 -1px 0 rgba(0, 0, 0, 0.3);
+      background: linear-gradient(145deg, #ff6500, #ff8500, #ff6500);
+    }
+
+    #btn-iniciar:active {
+      transform: translateY(-2px) scale(0.98);
+    }
+
+    .speed-lines {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .speed-line {
+      position: absolute;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #fff, transparent);
+      animation: speedLine 1.5s linear infinite;
+    }
+
+    .speed-line:nth-child(1) {
+      top: 25%;
+      animation-delay: 0s;
+    }
+
+    .speed-line:nth-child(2) {
+      top: 50%;
+      animation-delay: 0.3s;
+    }
+
+    .speed-line:nth-child(3) {
+      top: 75%;
+      animation-delay: 0.6s;
+    }
+
+    .sparks {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .spark {
+      position: absolute;
+      font-size: 1.5rem;
+      animation: sparkle 2s ease-in-out infinite;
+    }
+
+    .spark-1 {
+      top: 15%;
+      left: 10%;
+      animation-delay: 0s;
+    }
+
+    .spark-2 {
+      top: 25%;
+      right: 15%;
+      animation-delay: 0.4s;
+    }
+
+    .spark-3 {
+      top: 60%;
+      left: 20%;
+      animation-delay: 0.8s;
+    }
+
+    .spark-4 {
+      top: 70%;
+      right: 25%;
+      animation-delay: 1.2s;
+    }
+
+    .spark-5 {
+      top: 40%;
+      right: 50%;
+      animation-delay: 1.6s;
+    }
+
+    /* ===== ANIMACIONES DE LA PANTALLA DE INICIO ===== */
+    @keyframes backgroundShimmer {
+
+      0%,
+      100% {
+        opacity: 0.3;
+      }
+
+      50% {
+        opacity: 0.7;
+      }
+    }
+
+    @keyframes titleGlow {
+      0% {
+        text-shadow:
+          0 0 10px #ff4500,
+          0 0 20px #ff4500,
+          0 0 30px #ff4500,
+          2px 2px 0px #000,
+          4px 4px 0px #333;
+      }
+
+      100% {
+        text-shadow:
+          0 0 15px #ffd700,
+          0 0 25px #ffd700,
+          0 0 35px #ffd700,
+          2px 2px 0px #000,
+          4px 4px 0px #333;
+      }
+    }
+
+    @keyframes raceCars {
+      0% {
+        left: -10%;
+        transform: scale(1) rotateY(0deg);
+      }
+
+      25% {
+        transform: scale(1.1) rotateY(-5deg);
+      }
+
+      50% {
+        transform: scale(1) rotateY(0deg);
+      }
+
+      75% {
+        transform: scale(0.9) rotateY(5deg);
+      }
+
+      100% {
+        left: 110%;
+        transform: scale(1) rotateY(0deg);
+      }
+    }
+
+    @keyframes buttonPulse {
+
+      0%,
+      100% {
+        box-shadow:
+          0 8px 25px rgba(255, 69, 0, 0.4),
+          inset 0 1px 0 rgba(255, 255, 255, 0.2),
+          inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+      }
+
+      50% {
+        box-shadow:
+          0 8px 35px rgba(255, 69, 0, 0.7),
+          inset 0 1px 0 rgba(255, 255, 255, 0.3),
+          inset 0 -1px 0 rgba(0, 0, 0, 0.3);
+      }
+    }
+
+    @keyframes buttonFloat {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+
+    @keyframes speedLine {
+      0% {
+        left: -100%;
+        width: 0%;
+        opacity: 0;
+      }
+
+      10% {
+        opacity: 1;
+        width: 60%;
+      }
+
+      90% {
+        opacity: 1;
+        width: 60%;
+      }
+
+      100% {
+        left: 100%;
+        width: 0%;
+        opacity: 0;
+      }
+    }
+
+    @keyframes sparkle {
+
+      0%,
+      100% {
+        opacity: 0;
+        transform: scale(0.5) rotate(0deg);
+      }
+
+      50% {
+        opacity: 1;
+        transform: scale(1.2) rotate(180deg);
+      }
+    }
+
+    @keyframes shimmer {
+      0% {
+        left: -100%;
+      }
+      100% {
+        left: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body class="not-loaded">
+  <audio id="musica-fondo"
+    src="https://github.com/Baque2005/public-files/raw/refs/heads/main/2025/new%20west%20-%20those%20eyes%20%20sub.%20espa%C3%B1ol.mp3"></audio>
+  
+  <!-- Mensaje para escritorio -->
+  <div id="mensaje-escritorio">
+    <div class="mensaje-desktop-contenido">
+      <div class="mensaje-desktop-icono">📱</div>
+      <h1 class="mensaje-desktop-titulo">¡Oops!</h1>
+      <p class="mensaje-desktop-texto">
+        Esta experiencia está optimizada para dispositivos móviles.
+      </p>
+      <p class="mensaje-desktop-texto">
+        Por favor, abre esta página desde tu teléfono o tablet para disfrutar de la sorpresa completa.
+      </p>
+      <div style="margin-top: 2rem; font-size: 1rem; opacity: 0.8;">
+        💝 ¡Te esperamos en móvil! 💝
+      </div>
+    </div>
+  </div>
+
+  <div id="pantalla-inicio">
+    <div class="speed-lines">
+      <div class="speed-line"></div>
+      <div class="speed-line"></div>
+      <div class="speed-line"></div>
+    </div>
+
+    <!-- Efectos de chispas -->
+    <div class="sparks">
+      <div class="spark spark-1">✨</div>
+      <div class="spark spark-2">⭐</div>
+      <div class="spark spark-3">💫</div>
+      <div class="spark spark-4">✨</div>
+      <div class="spark spark-5">⭐</div>
+    </div>
+
+    <h1 class="inicio-titulo">🎃​ APLASTA ABAJO! 🎃​</h1>
+
+    <div class="cars-container">
+      <div class="car car--1">🏎️</div>
+      <div class="car car--2">🚗</div>
+      <div class="car car--3">🌷​</div>
+    </div>
+
+    <button id="btn-iniciar">🚀 ¡AQUI MRD, APURA! 🚀</button>
+  </div>
+  <div id="contenido-web" style="display:none;">
+    <div class="night"></div>
+
+    <!-- Texto romántico tipo título -->
+    <div class="special-text">
+      Feliz 30 de septiembre a tu lado machiin uwu❤!
+    </div>
+
+    <!-- Modal para mostrar la imagen y el mensaje -->
+    <div id="modal-flor">
+      <span id="cerrar-modal">&times;</span>
+      <img id="modal-img" src="" alt="Hot Wheels">
+      <div id="modal-msg"></div>
+    </div>
+    
+    <div class="flowers">
+      <div class="flower flower--1" onclick="mostrarModalFlor(0)">
+        <img class="flower__img--bg" src="https://i.postimg.cc/RhKXtRwp/a20fa7fa0c256ea866ceffbc27989923.png"
+          alt="Fondo flor" draggable="false" />
+        <img src="https://images-na.ssl-images-amazon.com/images/I/51N1kKcDjBL._AC_UL495_SR435,495_.jpg" alt="Girasol">
+        <div class="flower__line"></div>
+      </div>
+      <div class="flower flower--2" onclick="mostrarModalFlor(1)">
+        <img class="flower__img--bg" src="https://i.postimg.cc/RhKXtRwp/a20fa7fa0c256ea866ceffbc27989923.png"
+          alt="Fondo flor" draggable="false" />
+        <img src="https://speedcastings.com/cdn/shop/files/Hot_Wheels_-_99_Ford_F-150_SVT_Lighning_Negro.jpg" alt="Girasol">
+        <div class="flower__line"></div>
+      </div>
+      <div class="flower flower--3" onclick="mostrarModalFlor(2)">
+        <img class="flower__img--bg" src="https://i.postimg.cc/RhKXtRwp/a20fa7fa0c256ea866ceffbc27989923.png"
+          alt="Fondo flor" draggable="false" />
+        <img src="https://i.postimg.cc/RhKXtRwp/a20fa7fa0c256ea866ceffbc27989923.jpg" alt="Girasol">
+        <div class="flower__line"></div>
+      </div>
+      <div class="flower flower--4" onclick="mostrarModalFlor(3)">
+        <img class="flower__img--bg" src="https://i.postimg.cc/RhKXtRwp/a20fa7fa0c256ea866ceffbc27989923.png"
+          alt="Fondo flor" draggable="false" />
+        <img src="img.lazcdn.com/g/p/4fcc3d16c333be92d6e939c29078c7d9.jpg" alt="Girasol">
+        <div class="flower__line"></div>
+      </div>
+      <div class="flower flower--5" onclick="mostrarModalFlor(4)">
+        <img class="flower__img--bg" src="https://i.postimg.cc/RhKXtRwp/a20fa7fa0c256ea866ceffbc27989923.png"
+          alt="Fondo flor" draggable="false" />
+        <img src="https://images-cdn.ubuy.co.in/681c1d507a2f7b4a9e0c602b-hot-wheels-17-ford-f-150-raptor.jpg" alt="Girasol">
+        <div class="flower__line"></div>
+      </div>
+      <div class="flower flower--6" onclick="mostrarModalFlor(5)">
+        <img class="flower__img--bg" src="https://i.postimg.cc/RhKXtRwp/a20fa7fa0c256ea866ceffbc27989923.png"
+          alt="Fondo flor" draggable="false" />
+        <img src="https://i.postimg.cc/RhKXtRwp/a20fa7fa0c256ea866ceffbc27989923.jpg" alt="Girasol">
+        <div class="flower__line"></div>
+      </div>
+      <div class="flower flower--7" onclick="mostrarModalFlor(6)">
+        <img class="flower__img--bg" src="https://i.postimg.cc/RhKXtRwp/a20fa7fa0c256ea866ceffbc27989923.png"
+          alt="Fondo flor" draggable="false" />
+        <img src="https://https://http2.mlstatic.com/D_941337-MLM90776968811_082025-C.jpg" alt="Girasol">
+        <div class="flower__line"></div>
+      </div>
+      <div class="flower flower--8" onclick="mostrarModalFlor(7)">
+        <img class="flower__img--bg" src="https://i.postimg.cc/RhKXtRwp/a20fa7fa0c256ea866ceffbc27989923.png"
+          alt="Fondo flor" draggable="false" />
+        <img src="https://images-cdn.ubuy.com.eg/634ffd4d8be01f2b6f1d3d55-mattel-disney-pixar-039-s-cars.jpg" alt="Girasol">
+        <div class="flower__line"></div>
+      </div>
+      <div class="flower flower--9" onclick="mostrarModalFlor(8)">
+        <img class="flower__img--bg" src="https://i.postimg.cc/RhKXtRwp/a20fa7fa0c256ea866ceffbc27989923.png"
+          alt="Fondo flor" draggable="false" />
+        <img src="https://m.media-amazon.com/images/I/71lMECiOIXL._AC_SL1500_.jpg" alt="Girasol">
+        <div class="flower__line"></div>
+      </div>
+      <div class="flower flower--10" onclick="mostrarModalFlor(9)">
+        <img class="flower__img--bg" src="https://i.postimg.cc/RhKXtRwp/a20fa7fa0c256ea866ceffbc27989923.png"
+          alt="Fondo flor" draggable="false" />
+        <img src="https://modomarketar.vteximg.com.br/arquivos/ids/170966/Hot-Wheels-Chevrolet-Impala-Ss-Negro-Nro-232-1-11950.jpg" alt="Girasol">
+        <div class="flower__line"></div>
+      </div>
+
+      <div class="grow-ans" style="--d:1.2s">
+        <div class="flower__g-long">
+          <div class="flower__g-long__top"></div>
+          <div class="flower__g-long__bottom"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--1">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--2">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--3">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--4">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--5">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--6">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--7">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--8">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--9">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--10">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ===== DATOS Y CONFIGURACIONES =====
+    const floresData = [
+      {
+        img: "https://images-na.ssl-images-amazon.com/images/I/51N1kKcDjBL._AC_UL495_SR435,495_.jpg",
+        msg: "Manejar de noche, la vida que quiero, contigo a mi lado, muero feliz por la ptmr."
+      },
+      {
+        img: "https://speedcastings.com/cdn/shop/files/Hot_Wheels_-_99_Ford_F-150_SVT_Lighning_Negro.jpg",
+        msg: "Por ti me pruebo ese pan con chicharron 👉​👈.​"
+      },
+      {
+        img: "https://http2.mlstatic.com/D_NQ_NP_759312-MLM43967890225_112020-O.webp",
+        msg: "Admiro tu forma de ver la vida y lo fuerte que eres mi merida prado 💪​."
+      },
+      {
+        img: "https://img.lazcdn.com/g/p/4fcc3d16c333be92d6e939c29078c7d9.jpg_960x960q80.jpg",
+        msg: "Por ti le sonriyo al telefono como gil ps"
+      },
+      {
+        img: "https://images-cdn.ubuy.co.in/681c1d507a2f7b4a9e0c602b-hot-wheels-17-ford-f-150-raptor.jpg",
+        msg: "Quiero ser tu compañia de noche y de dia <3"
+      },
+      {
+        img: "https://www.picclickimg.com/73EAAOSwDGxn9RNQ/Hot-Wheels-67-Chevy-C10-Camioneta.webp",
+        msg: "Por ti me pruebo ese pan con chicharron 👉​👈 uwu"
+      },
+      {
+        img: "https://http2.mlstatic.com/D_941337-MLM90776968811_082025-C.jpg",
+        msg: "Animo con todo mi pinsheshita"
+      },
+      {
+        img: "https://images-cdn.ubuy.com.eg/634ffd4d8be01f2b6f1d3d55-mattel-disney-pixar-039-s-cars.jpg",
+        msg: "Manejar de noche, la vida que quiero, contigo a mi lado, muero feliz por la ptmr."
+      },
+      {
+        img: "https://m.media-amazon.com/images/I/71lMECiOIXL._AC_SL1500_.jpg",
+        msg: "Te quiero muchiito"
+      },
+      {
+        img: "https://modomarketar.vteximg.com.br/arquivos/ids/170966/Hot-Wheels-Chevrolet-Impala-Ss-Negro-Nro-232-1-11950.jpg",
+        msg: "Yo el mas gei, por querer a otro macho"
+      }
+    ];
+
+    // ===== FUNCIONES PRINCIPALES =====
+    function mostrarModalFlor(idx) {
+      const modal = document.getElementById('modal-flor');
+      const modalImg = document.getElementById('modal-img');
+      const modalMsg = document.getElementById('modal-msg');
+      const specialText = document.querySelector('.special-text');
+
+      modalImg.src = floresData[idx].img;
+      modalMsg.textContent = floresData[idx].msg;
+      modal.style.display = 'flex';
+      
+      // Ocultar el texto especial cuando el modal está abierto
+      if (specialText) {
+        specialText.style.opacity = '0';
+        specialText.style.visibility = 'hidden';
+      }
+    }
+
+    // ===== INICIALIZACIÓN =====
+    document.addEventListener('DOMContentLoaded', function () {
+      // Configurar modal
+      document.getElementById('cerrar-modal').onclick = function () {
+        const modal = document.getElementById('modal-flor');
+        const specialText = document.querySelector('.special-text');
+        
+        modal.style.display = 'none';
+        
+        // Mostrar el texto especial cuando el modal se cierra
+        if (specialText) {
+          specialText.style.opacity = '1';
+          specialText.style.visibility = 'visible';
+        }
+      };
+
+      document.getElementById('modal-flor').addEventListener('click', function (e) {
+        if (e.target === this) {
+          const specialText = document.querySelector('.special-text');
+          
+          this.style.display = 'none';
+          
+          // Mostrar el texto especial cuando el modal se cierra
+          if (specialText) {
+            specialText.style.opacity = '1';
+            specialText.style.visibility = 'visible';
+          }
+        }
+      });
+
+      // Configurar pantalla de inicio
+      const btn = document.getElementById('btn-iniciar');
+      const musica = document.getElementById('musica-fondo');
+      const pantalla = document.getElementById('pantalla-inicio');
+      const contenido = document.getElementById('contenido-web');
+
+      btn.addEventListener('click', function () {
+        // Efecto de explosión al hacer clic
+        btn.style.transform = 'scale(0.8)';
+        btn.textContent = '❤️‍🔥​ Fuimonos a la csm ❤️‍🔥​';
+
+        // Añadir clase de transición suave
+        pantalla.style.transition = 'opacity 1s ease-out, transform 1s ease-out';
+        pantalla.style.opacity = '0';
+        pantalla.style.transform = 'scale(1)';
+
+        setTimeout(() => {
+          pantalla.style.display = 'none';
+          contenido.style.display = '';
+          musica.volume = 0.7;
+          musica.play().catch(() => {
+            btn.textContent = 'Dale play a la música arriba';
+          });
+          document.body.classList.remove("not-loaded");
+        }, 1000);
+      });
+    });
+
+    // ===== ANIMACIONES Y EFECTOS =====
+    window.onload = () => {
+      setTimeout(() => {
+        document.body.classList.remove("not-loaded");
+      }, 1000);
+    };
+  </script>
+  <script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
